@@ -1,0 +1,18 @@
+# Core dependencies for AI Blog Header Generator
+requests>=2.31.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# Optional: For async operations
+aiohttp>=3.9.0
+
+# Optional: For enhanced CLI
+rich>=13.0.0
+click>=8.1.0
+
+# Development dependencies
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
